@@ -8,6 +8,7 @@ ROOT = Path(__file__).resolve().parent
 ROUTES = {
     "/": (ROOT / "index.html", "text/html; charset=utf-8", None),
     "/static/style.css": (ROOT / "static" / "style.css", "text/css; charset=utf-8", None),
+    "/static/script.js": (ROOT / "static" / "script.js", "text/javascript; charset=utf-8", None),
     "/static/photo.png": (ROOT / "static" / "photo.png", "image/png", None),
     "/cv.pdf": (
         ROOT / "cv.pdf",
